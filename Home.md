@@ -1,7 +1,3 @@
-Aquí tienes una versión en Markdown con más resaltado para la Wiki Home de tu proyecto "Animati":
-
-markdown
-
 # **ANIMATI APP**
 
 ---
@@ -31,8 +27,8 @@ markdown
 ### 📂 **Repositorios del Proyecto**
 
 **El proyecto está basado en repositorios de la organización:**
-- [**Repositorio 1**](https://github.com/AnimatiWA)
-- [**Repositorio 2**](https://github.com/AnimatiWA/AnimatiWeb)
+- [**Organizacion**](https://github.com/AnimatiWA)
+- [**AnimatiWeb**](https://github.com/AnimatiWA/AnimatiWeb)
 
 
 ---
