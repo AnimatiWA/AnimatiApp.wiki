@@ -51,6 +51,24 @@ El objetivo principal del Sprint 0 es establecer las bases para el proyecto "Ani
 </div>
 
 
+---
+
+- ### [**Reunión 2: Configuración del Ambiente y Reparto de Tareas**](#)
+  - **Fecha:** 22/08/2024
+  - **Agenda:**
+    - **Configuración del ambiente de desarrollo**: Se llevó a cabo la configuración del entorno de trabajo para todos los miembros del equipo, asegurando que todos utilizaran la misma versión de Android Studio para evitar problemas de compatibilidad que pudieran surgir durante el desarrollo. Se revisaron las configuraciones comunes y se solucionaron problemas técnicos que algunos miembros enfrentaron.
+    - **Repartición de Historias de Usuario (#US)**: Se distribuyeron las historias de usuario entre los miembros del equipo, asignando a cada uno las historias más adecuadas según sus habilidades y responsabilidades. Se discutió la importancia de comprender plenamente las historias de usuario y se proporcionaron directrices sobre cómo abordarlas.
+    - **Distribución de Tareas (#TK)**: Además de las historias de usuario, se asignaron tareas específicas a cada miembro del equipo. Estas tareas incluían la implementación de funcionalidades, la configuración de componentes del sistema y la preparación de la documentación técnica. Se enfatizó la necesidad de seguir las convenciones establecidas y mantener una comunicación continua para asegurar que todos estén alineados con los objetivos del sprint.
+  
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/27708464-df69-4a23-afde-ad589ee37fb8" alt="20240815" width="200"/>
+</div>
+
+
+
+---
+
+
 
 ---
 
