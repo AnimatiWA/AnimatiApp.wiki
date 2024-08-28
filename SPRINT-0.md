@@ -71,12 +71,12 @@ El objetivo principal del Sprint 0 es establecer las bases para el proyecto "Ani
     - **Revisión de Tareas Completadas**: El equipo revisó todas las tareas y las historias de usuario completadas durante el Sprint 0. Se verificó que todos los entregables cumplieran con los criterios de aceptación establecidos y se discutió la calidad del trabajo realizado.
     - **Demostración de Funcionalidades**: Se realizaron demostraciones de las funcionalidades implementadas, mostrando cómo cada una cumple con los requisitos especificados. Se destacó la usabilidad de la aplicación y se recibieron comentarios constructivos para futuras mejoras.
     - **Retrospectiva del Sprint**: Se realizó una retrospectiva del sprint, donde cada miembro del equipo compartió sus perspectivas sobre lo que funcionó bien y qué áreas necesitan mejoras. 
-      - **Pros**:
+      - **Fortalezas**:
         - Colaboración efectiva entre los miembros del equipo.
         - Buena comunicación y resolución rápida de problemas técnicos.
         - Cumplimiento de la mayoría de los objetivos del sprint dentro del plazo.
         - Implementación exitosa del tablero Kanban en GitHub para la gestión de tareas.
-      - **Contras**:
+      - **Debilidades**:
         - Algunos retrasos en la configuración del ambiente de desarrollo.
         - La necesidad de mejorar la documentación para evitar confusiones en futuras tareas.
         - Falta de claridad en algunos criterios de aceptación de las historias de usuario.
