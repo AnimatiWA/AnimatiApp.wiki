@@ -64,9 +64,25 @@ El objetivo principal del Sprint 0 es establecer las bases para el proyecto "Ani
   <img src="https://github.com/user-attachments/assets/27708464-df69-4a23-afde-ad589ee37fb8" alt="20240815" width="200"/>
 </div>
 
-
-
 ---
+- ### [**Reunión 3: Cierre del Sprint 0**](#)
+  - **Fecha:** 27/08/2024
+  - **Agenda:**
+    - **Revisión de Tareas Completadas**: El equipo revisó todas las tareas y las historias de usuario completadas durante el Sprint 0. Se verificó que todos los entregables cumplieran con los criterios de aceptación establecidos y se discutió la calidad del trabajo realizado.
+    - **Demostración de Funcionalidades**: Se realizaron demostraciones de las funcionalidades implementadas, mostrando cómo cada una cumple con los requisitos especificados. Se destacó la usabilidad de la aplicación y se recibieron comentarios constructivos para futuras mejoras.
+    - **Retrospectiva del Sprint**: Se realizó una retrospectiva del sprint, donde cada miembro del equipo compartió sus perspectivas sobre lo que funcionó bien y qué áreas necesitan mejoras. 
+      - **Pros**:
+        - Colaboración efectiva entre los miembros del equipo.
+        - Buena comunicación y resolución rápida de problemas técnicos.
+        - Cumplimiento de la mayoría de los objetivos del sprint dentro del plazo.
+        - Implementación exitosa del tablero Kanban en GitHub para la gestión de tareas.
+      - **Contras**:
+        - Algunos retrasos en la configuración del ambiente de desarrollo.
+        - La necesidad de mejorar la documentación para evitar confusiones en futuras tareas.
+        - Falta de claridad en algunos criterios de aceptación de las historias de usuario.
+    - **Documentación del Proceso**: Se discutió la importancia de documentar el proceso y los aprendizajes de este sprint. Se acordó actualizar el Wiki del proyecto en GitHub con las decisiones tomadas, las lecciones aprendidas, y cualquier cambio en la estructura del equipo o en la metodología.
+    - **Planificación de Sprints Futuros**: Se discutieron los aprendizajes del Sprint 0 y cómo aplicarlos en los próximos sprints. El equipo planificó estrategias para mejorar la eficiencia y reducir los problemas técnicos en el futuro.
+    - **Asignación de Responsabilidades**: Se reorganizaron las responsabilidades de los miembros del equipo en función de las lecciones aprendidas y la disponibilidad para los próximos sprints. Se asignaron líderes para las próximas tareas clave y se reforzó el rol del Scrum Master en la facilitación del proceso.
 
 
 
@@ -74,6 +90,6 @@ El objetivo principal del Sprint 0 es establecer las bases para el proyecto "Ani
 
 ## 📌 **Notas y Documentación Adicional**
 
-**Enlace a la documentación completa del proyecto**: [Documentación](URL)
+**Enlace a la documentación completa del proyecto**: **[Ver Documento Original](https://docs.google.com/document/d/181asPgRty5E_zeGLfXPsfp_R_RInSES4/edit?usp=sharing&ouid=101065391696446254315&rtpof=true&sd=true)**
 
 ---
