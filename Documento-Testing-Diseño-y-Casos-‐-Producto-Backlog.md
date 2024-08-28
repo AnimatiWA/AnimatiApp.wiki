@@ -26,9 +26,11 @@ El Product Backlog está organizado en un documento Excel para facilitar la visu
 ### 📊 **Columnas Principales:**
 - **ID de Historia:** Identificador único de cada historia.
 - **Descripción:** Explicación detallada de la funcionalidad.
-- **Prioridad:** Nivel de importancia dentro del desarrollo.
-- **Criterios de Aceptación:** Condiciones específicas para cumplir.
 - **Tareas Asociadas:** Descripción de las tareas necesarias.
+- **Criterios de Aceptación:** Condiciones específicas para cumplir.
+- **Prioridad:** Nivel de importancia dentro del desarrollo.
+
+
 
 ---
 
