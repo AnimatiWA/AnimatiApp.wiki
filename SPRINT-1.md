@@ -41,7 +41,7 @@
 
 ---
 
-## 🕒 **Reuniones del Sprint 1**
+## 🕒 **Weekly Meetings - Reuniones Semanales**
 
 - ### [**Reunión 1: Inicio del Sprint 1**](#)
   - **Fecha:** 05/09/2024
