@@ -77,6 +77,8 @@ La aplicación estará disponible para dispositivos Android y contará con una i
 - **#US8:** Proceso de Pago: Como usuario, quiero poder realizar el pago de los productos en mi carrito para completar mi compra.
 - **#US9:** Historial de Compras: Como usuario, quiero poder ver mi historial de compras para revisar las transacciones anteriores.
 - **#US10:** Gestión de Perfil de Usuario: Como usuario, quiero poder editar mi perfil para mantener mi información actualizada.
+- **#US11:** Como desarrollador, quiero que el back-end previamente utilizado en el proyecto web se pueda usar en la aplicación móvil.
+
 
 ### 🛠️ 5.2 Tareas (Tasks)
 
@@ -155,6 +157,19 @@ La aplicación estará disponible para dispositivos Android y contará con una i
 - **#TK17:** Crear Milestones en GitHub para los Sprints con fechas de inicio y fin.
 
 - **#TK18:** Implementar y mantener el tablero Kanban con las columnas: To Do, In Progress, Testing, Testing Passed, Done.
+
+### #TK19: Revisión del Back-End Antiguo
+- **TK19.1:** Configurar el back-end antiguo para que se ejecute correctamente, incluida la creación de un entorno virtual para Django.
+- **TK19.2:** Analizar los modelos, vistas y serializers preexistentes para definir el uso de cada endpoint del back-end.
+- **TK19.3:** Hacer las correcciones necesarias para que los endpoints funcionen correctamente y mantengan un formato estandarizado.
+- **TK19.4:** Testear los endpoints para comprobar su funcionamiento y verificar el formato de la petición que reciben y la información que devuelven.
+
+### #TK20: Diseño del Proyecto en Figma
+- **TK20.1:** Crear el diseño inicial de la aplicación en Figma.
+- **TK20.2:** Definir el estilo visual general (colores, tipografías, iconos).
+- **TK20.3:** Diseñar las pantallas principales de la aplicación (Inicio, Registro, Contacto, etc.).
+- **TK20.4:** Compartir los enlaces y especificaciones del diseño con el equipo de desarrollo.
+
 
 ---
 
