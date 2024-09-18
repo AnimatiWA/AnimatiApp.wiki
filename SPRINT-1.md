@@ -45,7 +45,7 @@
 
 - ### [**Reunión 1: Inicio del Sprint 1**](#)
   - **Fecha:** 05/09/2024
-  - **Agenda:**
+  - **Temas tratados:**
     - 🛠️ Creación del proyecto en la rama develop.
     - 🖼️ Repartición de activities entre los miembros.
     - 🎨 Unificación de colores, fuentes y diseño para todos.
