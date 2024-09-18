@@ -55,3 +55,31 @@
 </div>
 
 ---
+
+- ### [**Reunión 2: Revisión del progreso del Sprint 1**](#)
+  - **Fecha:** 12/09/2024
+  - **Temas tratados:**
+    - 👥 Se revisó el avance de cada integrante en las tareas asignadas.
+    - 📝 Se asignaron nuevas tareas a cada miembro del equipo.
+    - 📄 Se organizó la documentación para asegurar que esté actualizada.
+    - ⏳ Se fijó una fecha límite para la entrega de las tareas pendientes.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/4ff918a6-0918-4c5e-abb5-6cc3a9de2856" alt="20240815" width="200"/>
+</div>
+
+---
+
+- ### [**Reunión 3: Finalización del Sprint 1**](#)
+  - **Fecha:** 16/09/2024
+  - **Temas tratados:**
+    - ✅ Se dio por finalizado el trabajo en algunas de las tareas asignadas.
+    - 👁️ Se revisó el progreso final de cada integrante.
+    - 🔄 Se unificaron las activities en la rama develop para luego fusionarlas con la rama main.
+    - 🖋️ Se completó la documentación correspondiente al sprint.
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/85615bd5-9a26-46af-8d47-1a0766743c55" alt="20240815" width="200"/>
+</div>
+
+
