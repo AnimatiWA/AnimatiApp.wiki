@@ -1,8 +1,8 @@
-# :beetle: Documentación de Testing
+# 🐞 Documentación de Testing
 ---
 ### 👉**[ENLACE A PLANILLAS DE TRABAJO](https://docs.google.com/spreadsheets/d/1WLW116SPss63AjFa67K-Zl7Wev9ri-zO/edit?gid=538214942#gid=538214942)**👈
 ---
-## :clipboard: Identificación de escenarios
+## 📋 Identificación de escenarios
 
 
 Como primera tarea dentificamos las funcionalidades principales de **Animati App**, para generar a partir de estos los casos de prueba específicos que aseguren una cobertura adecuada a cada escenario. 
@@ -59,7 +59,7 @@ Elaboración de una meticulosa matriz de pruebas para cubrir todos los posibles 
 
 ---
 
-## :beetle: Reporte de bugs (:hourglass_flowing_sand: En construcción)
+## 🐞 Reporte de bugs (⏳ En construcción)
 
 
 
