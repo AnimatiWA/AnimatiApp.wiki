@@ -1,6 +1,7 @@
 # :beetle: Documentación de Testing
+---
 ### 👉**[ENLACE A PLANILLAS DE TRABAJO](https://docs.google.com/spreadsheets/d/1WLW116SPss63AjFa67K-Zl7Wev9ri-zO/edit?gid=538214942#gid=538214942)**👈
-
+---
 ## :clipboard: Identificación de escenarios
 
 
@@ -28,6 +29,7 @@ Como primera tarea dentificamos las funcionalidades principales de **Animati App
 | Formulario de contacto   | 6    | TC017 - Verificar envío de mensaje de contacto                                            |         |                                                           |
 |                          |      | TC018 - Verificar no envío de mensaje si no se completa campo correo electrónico            |         |                                                           |
 
+---
 ## 🔍 Casos de prueba
 
 
@@ -55,7 +57,7 @@ Elaboración de una meticulosa matriz de pruebas para cubrir todos los posibles 
 | TC017 | FORMULARIO DE CONTACTO | Verificar envío de mensaje de contacto                         | Verificar que el mensaje de contacto se envíe y reciba correctamente, al igual que sus campos | N/A                                                   | Nombre: Alejo Ferreira<br>Correo electrónico: contact@gmail.com<br>Mensaje: Verificación de contacto                                                         | 1. Navegar a formulario de contacto.<br>2. Completar campos con datos de entrada indicados.<br>3. Clic en enviar. | Se debería enviar el mensaje al correo de Animati con los datos ingresados.                          | N/A       |           | #FormularioContacto     |           | Uriel Rochetti      |                     |                    |                     |
 | TC018 | FORMULARIO DE CONTACTO | Verificar no envío de mensaje si no se completa campo correo electrónico | Verificar que el sistema no permita el envío de mensaje si no se completa el correo electrónico | N/A                                                   | Nombre: María Iñaky<br>Correo electrónico:<br>Mensaje: Verificación de campo obligatorio                                                                    | 1. Navegar a formulario de contacto.<br>2. Completar campos con datos de entrada indicados.<br>3. Clic en enviar. | No se debería enviar el mensaje. Alerta de campo correo electrónico obligatorio                        | N/A       |           | #FormularioContacto     |           | Uriel Rochetti      |                     |                    |                     |
 
-
+---
 
 ## :beetle: Reporte de bugs (:hourglass_flowing_sand: En construcción)
 
