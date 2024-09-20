@@ -5,7 +5,7 @@
 ## 📋 Identificación de escenarios
 
 
-Como primera tarea dentificamos las funcionalidades principales de **Animati App**, para generar a partir de estos los casos de prueba específicos que aseguren una cobertura adecuada a cada escenario. 
+Como primera tarea identificamos las funcionalidades principales de **Animati App**, para generar a partir de estas los casos de prueba específicos que aseguren una cobertura adecuada a cada escenario. 
 
 
 | Escenario                | N°   | Información                                                                              | SI / NO | Validación Checklist                                      |
