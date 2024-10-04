@@ -4,7 +4,7 @@
 
 ## 📅 **Duración del Sprint:** 
 **Fecha de Inicio:** 03/10/2024  
-**Fecha de Fin:** 23/10/2024
+**Fecha de Fin:** (Fecha por definir)
 
 ---
 
@@ -51,7 +51,7 @@ El Sprint 2 tiene como objetivo continuar con el desarrollo de la aplicación m�
 
 ## 🕒 **Weekly Meetings - Reuniones Semanales**
 
-### **Reunión 1: Inicio del Sprint 2**
+### <span style="color:blue;">**Reunión 1: Inicio del Sprint 2**</span>
 - **Fecha:** 03/10/2024
 - **Agenda:**
   - Revisión de los objetivos del Sprint 2.
