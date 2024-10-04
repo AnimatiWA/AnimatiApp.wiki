@@ -1,10 +1,10 @@
-# **Sprint 2 - Planificación y Ejecución**
+# **Sprint 2 - Puesta en marcha de la App **
 
 ---
 
 ## 📅 **Duración del Sprint:** 
 **Fecha de Inicio:** 03/10/2024  
-**Fecha de Fin:** (Fecha por definir)
+**Fecha de Fin:** 23/10/2024
 
 ---
 
