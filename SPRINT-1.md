@@ -82,4 +82,28 @@
   <img src="https://github.com/user-attachments/assets/85615bd5-9a26-46af-8d47-1a0766743c55" alt="20240815" width="200"/>
 </div>
 
+### [**Reunión 4: Retrospectiva del Sprint 1**](#)
+- **Fecha:** 21/09/2024
+- **Temas tratados:**
+
+#### **Lo que se hizo bien:**
+- 👥 **Trabajo en equipo:** Buena colaboración entre los integrantes en la unificación de las activities.
+- 📝 **Documentación:** Se completaron correctamente las ceremonias y el registro de tareas en el IEEE830.
+- 🔄 **Integración:** Se lograron fusionar las activities en la rama develop sin conflictos mayores.
+- 🛠️ **Soluciones técnicas:** Se resolvieron los problemas de compatibilidad de versiones en el archivo `build.gradle` con AGP.
+
+#### **Lo que debemos mejorar:**
+- 🔧 **Incompatibilidad de versiones:** Alguien estaba utilizando la versión de Koala con AGP 8.6.0, lo que generó incompatibilidades con versiones anteriores (8.5.1). Se resolvió modificando `build.gradle` en la línea `id 'com.android.application' version '8.5.1' apply false`.
+- 📋 **Activity Main:** No se realizó el cambio necesario en la `MainActivity`. Se debe eliminar o actualizar en el siguiente sprint.
+- 📄 **Gestión de Proyecto:** El README necesita eliminar la sección "Tablero de Tareas y Preferencias" y modificar la primera sección para no especificar fechas y sprints.
+- 📑 **IEEE830:** Modificar el formato para cumplir con lo publicado en la plataforma, incluyendo los detalles del autor y la referencia de cambio.
+- 📝 **Ceremonias:** Incluir de forma clara la ceremonia de retrospectiva en los registros.
+
+#### **Plan de acción para el Sprint 2:**
+1. 🔄 **Actualizar la `MainActivity`:** Eliminar o modificar para cumplir con los requisitos.
+2. 📋 **Mejorar la gestión de la documentación:** Actualizar el README y modificar el IEEE830 conforme a las observaciones.
+3. 🗂️ **Asegurar la correcta organización del Kanban:** Mover las tareas de Sprint 2 fuera de la columna "Testing QA" y mantener solo los casos de prueba registrados como bugs.
+4. 🛠️ **Definir las pruebas con mayor detalle:** Etiquetar correctamente los tipos de prueba en Testing (funcionales, login, exploratorias, usabilidad, etc.) y definir la severidad/prioridad de las pruebas.
+5. 📅 **Revisión de participación:** Evaluar la situación de Juan José Salinas, quien no estaría participando en el proyecto.
+
 
