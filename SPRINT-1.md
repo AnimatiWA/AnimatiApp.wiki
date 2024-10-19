@@ -104,6 +104,6 @@
 2. 📋 **Mejorar la gestión de la documentación:** Actualizar el README y modificar el IEEE830 conforme a las observaciones.
 3. 🗂️ **Asegurar la correcta organización del Kanban:** Mover las tareas de Sprint 2 fuera de la columna "Testing QA" y mantener solo los casos de prueba registrados como bugs.
 4. 🛠️ **Definir las pruebas con mayor detalle:** Etiquetar correctamente los tipos de prueba en Testing (funcionales, login, exploratorias, usabilidad, etc.) y definir la severidad/prioridad de las pruebas.
-5. 📅 **Revisión de participación:** Evaluar la situación de Juan José Salinas, quien no estaría participando en el proyecto.
+5. 📅 **Revisión de participación:** Evaluar la situación de Jcompañeros, quienes no estaría participando en el proyecto.
 
 
