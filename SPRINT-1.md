@@ -82,9 +82,9 @@
   <img src="https://github.com/user-attachments/assets/85615bd5-9a26-46af-8d47-1a0766743c55" alt="20240815" width="200"/>
 </div>
 
-### [**Reunión 4: Retrospectiva del Sprint 1**](#)
-- **Fecha:** 21/09/2024
-- **Temas tratados:**
+- ### [**Reunión 4: Retrospectiva del Sprint 1**](#)
+  - **Fecha:** 21/09/2024
+  - **Temas tratados:**
 
 #### **Lo que se hizo bien:**
 - 👥 **Trabajo en equipo:** Buena colaboración entre los integrantes en la unificación de las activities.
