@@ -83,7 +83,7 @@
 </div>
 
 - ### [**Reunión 4: Retrospectiva del Sprint 1**](#)
-  - **Fecha:** 21/09/2024
+  - **Fecha:** 08/10/2024
   - **Temas tratados:**
 
 #### **Lo que se hizo bien:**
