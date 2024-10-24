@@ -5,7 +5,7 @@
 ---
 
 ## 1️⃣ **Objetivo**
-El objetivo es desarrollar un entorno **seguro** para **AnimatiApp**, una aplicación móvil de Android que incluye un **carrito de compras**, **pasarela de pagos**, y un **formulario de contacto**. Se implementarán políticas de seguridad basadas en buenas prácticas para proteger contra ciberataques comunes, garantizando la **confidencialidad**, **integridad**, y **disponibilidad** de los datos de los usuarios. 🔐
+ Implementar un Sistema de Gestión de Riesgos en AnimatiApp, asegurando la identificación, evaluación y mitigación de riesgos asociados a la ciberseguridad en la aplicación móvil. Esto se realizará mediante políticas de seguridad basadas en las normativas ISO/IEC 27001:2023 e ISO/IEC 27002:2023. 🔐
 
 ---
 
