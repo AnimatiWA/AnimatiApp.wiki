@@ -6,6 +6,85 @@
 
 ---
 
+---
+
+# 🎬 **Demostración en Video de como quedó la App en el Sprint 02 - Versión Final** 🎬
+
+[![Video de Demostración](https://img.youtube.com/vi/YOUR_VIDEO_ID_HERE/0.jpg)](https://youtube.com/shorts/YOUR_VIDEO_ID_HERE?feature=share)
+
+---
+
+## 1️⃣ **Pantalla de Login**
+
+![Pantalla de Login](https://github.com/user-attachments/assets/62395405-6b76-4d18-9b26-949fe1c0d099)
+
+
+
+En esta pantalla, los usuarios pueden ingresar a su cuenta con su nombre de usuario y contraseña. También tienen la opción de recuperar la contraseña si la han olvidado.
+
+---
+
+## 2️⃣ **Pantalla de Registro**
+
+![Pantalla de Registro](https://github.com/user-attachments/assets/75a6dd19-d2bf-48dc-9e6e-a3fcfd28e40c)
+
+
+Si el usuario no tiene una cuenta, puede crear una proporcionando un nombre de usuario, correo electrónico y contraseña. Una vez registrado, podrá iniciar sesión y disfrutar de todas las funcionalidades de **AnimatiApp**.
+
+---
+
+## 3️⃣ **Pantalla de Inicio**
+
+![Pantalla de Inicio](https://github.com/user-attachments/assets/bbc82706-9f09-4e4b-a92a-129ee75b721f)
+
+
+La primera pantalla que el usuario ve al iniciar **AnimatiApp**. Aquí pueden ver productos destacados y una breve introducción de la tienda. El usuario también puede navegar por diferentes categorías.
+
+---
+
+## 4️⃣ **Pantalla de Producto**
+
+![Pantalla de Producto](https://github.com/user-attachments/assets/ccacef35-1c73-4626-b4bd-c492b585d8f1)
+
+
+Los usuarios pueden ver los detalles de los productos, incluyendo sus características, precios, y descripciones. Tienen la opción de agregar el producto al carrito o continuar explorando otros productos.
+
+---
+
+## 5️⃣ **Pantalla del Carrito de Compras**
+
+![Pantalla del Carrito](https://github.com/user-attachments/assets/9cc7ae48-819b-4fc0-89ab-7e2770f58426)
+
+
+El carrito permite a los usuarios revisar los productos seleccionados, ver su precio total, modificar las cantidades de los productos, y proceder al pago para finalizar la compra.
+
+---
+
+## 6️⃣ **Pantalla de Contacto**
+
+![Pantalla de Contacto](https://github.com/user-attachments/assets/c1707758-42ce-4db7-a114-2728cdfe88e5)
+
+
+En la pantalla de **Contacto**, los usuarios pueden completar un formulario sencillo para enviar preguntas o comentarios directamente a la tienda. También se incluyen enlaces a redes sociales y número de teléfono.
+
+---
+
+## 7️⃣ **Pantalla de Olvidé mi Contraseña**
+
+![Pantalla de Olvidé mi Contraseña](https://github.com/user-attachments/assets/894ba42d-9cf0-4f8a-8e59-ba40db3b5c24)
+
+Si el usuario ha olvidado su contraseña, puede acceder a esta pantalla para recuperarla. Solo necesita ingresar su correo electrónico registrado, y recibirá un enlace para restablecer su contraseña.
+
+---
+
+---
+
+# 🎬 **Demostración en Video de como va quedando la App en el Sprint 01 ** 🎬
+
+[![Video de Demostración](https://img.youtube.com/vi/WCyzjCyqpLc/0.jpg)](https://youtube.com/shorts/WCyzjCyqpLc?feature=share)
+
+---
+
 ## 1️⃣ **Pantalla de Inicio**
 
 ![Inicio de la Aplicación](https://github.com/user-attachments/assets/8d60cd91-0b5b-40d3-9b34-fc14ef6c4527)
