@@ -58,12 +58,49 @@ El Sprint 2 tiene como objetivo continuar con el desarrollo de la aplicación m�
   - Asignación de tareas a los miembros del equipo.
   - Discusión de los desafíos esperados en cuanto a la implementación del CRUD completo y la integración con la API.
   - Planificación para la automatización de pruebas y validación de las medidas de seguridad.
-  
+
 <div align="center">
   <img src="https://github.com/user-attachments/assets/d51be262-9884-4023-a228-2813536e3f36" alt="Imagen de WhatsApp 2024-10-03 a las 20 43 07_6984a057" width="500"/>
 </div>
 
 ---
+
+### <span style="color:blue;">**Reunión 2: Avance del Sprint 2**</span>  
+- **Fecha:** 12/10/2024  
+- **Agenda:**
+  - Revisión del progreso en las tareas asignadas.
+  - Evaluación del estado del CRUD y pruebas iniciales de funcionalidad.
+  - Discusión de cualquier bloqueo o desafío en la implementación de las funciones planificadas.
+  - Planificación para completar las tareas restantes y asegurar la integración de los avances en GitHub.
+
+---
+
+### <span style="color:blue;">**Reunión 3: Problemas del Sprint 2**</span>  
+- **Fecha:** 19/10/2024  
+- **Agenda:**
+  - Discusión de problemas encontrados durante el desarrollo del CRUD.
+  - Evaluación de los inconvenientes técnicos con la API y las pruebas.
+  - Análisis de cómo estos problemas impactan el calendario del Sprint y posibles soluciones.
+  - Planificación de acciones para mitigar los retrasos y ajustar los objetivos finales.
+
+---
+
+### **Reunión 4: Problemas en el Cierre del Sprint 2**  
+- **Fecha:** 23/10/2024  
+- **Agenda:**
+  - Discusión de problemas encontrados en las etapas finales del Sprint.
+  - Evaluación de errores en las funcionalidades implementadas y cómo afectaron las pruebas.
+  - Dificultades con la exportación del APK/ZIP final y su subida al repositorio.
+  - Revisión de bloqueos relacionados con la integración del CRUD y validación de seguridad.
+  - Planificación de acciones para mitigar estos problemas antes del cierre definitivo.
+  - Ajustes finales en la documentación y el video grupal de la demo para garantizar la entrega completa del proyecto.
+  
+---
+
+  
+
+
+
 
 ## 📌 **Notas y Documentación Adicional**
 
