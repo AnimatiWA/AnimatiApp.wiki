@@ -73,28 +73,56 @@ Se crearán procedimientos claros para la **comunicación interna** y **externa*
 * Privacidad de Datos 
 🔐
 
-### 💻 **7.2. Protección contra Malware y Ransomware**
-Se validarán y sanearán todos los datos introducidos para evitar la introducción de **scripts maliciosos** y ataques como el **ransomware** o la **inyección SQL**. 🛡️
-
-### 🔒 **7.3. Política de Seguridad en las Comunicaciones**
-Todo el tráfico entre la aplicación móvil y el servidor será cifrado mediante **HTTPS con TLS 1.2 o superior**, protegiendo contra ataques como el **Man-in-the-Middle (MitM)**. 🌐🔒
-
-### 🗄️ **7.4. Protección de la Base de Datos**
-Solo los usuarios y servicios esenciales tendrán acceso a los **datos críticos**. Se implementará el principio de **mínimos privilegios** y se utilizarán consultas parametrizadas para prevenir inyecciones SQL. 🗄️🔐
-
-### 🔑 **7.5. Gestión de Contraseñas**
-Se forzará a los usuarios a crear **contraseñas complejas** y se utilizarán algoritmos seguros como **bcrypt** para almacenar las contraseñas de manera segura. 🔑🛡️
-
-### 📧 **7.6. Protección Contra Phishing**
-Se instruirá a los usuarios sobre la verificación de mensajes de correo electrónico sospechosos, protegiéndolos contra **ataques de phishing**. 🛡️📧
-
-### 📂 **7.7. Protección de Datos y Copias de Seguridad**
-Se implementará el **cifrado de datos en reposo** y se realizarán **copias de seguridad periódicas** para proteger la integridad de la información en caso de un ataque de ransomware. 🔐💾
-
-### 🔍 **7.8. Monitoreo y Respuesta a Incidentes**
-Se implementará un sistema de **monitoreo de tráfico** para detectar actividades sospechosas y un plan de **respuesta a incidentes** en caso de ataques. 🔍⚠️
+### 💻 **7.2. Políticas de Buenas Prácticas Profesionales No Solicitadas por el Usuario**
+* Monitoreo de Actividades
+* Copias de Seguridad
+🛡️
 
 ---
 
-## 8️⃣ **Conclusión**
-Con este plan de seguridad, **AnimatiApp** protege los datos de los usuarios contra una variedad de ciberataques conocidos, asegurando un entorno seguro y confiable. Además, se establece una base sólida para cumplir con la norma **UNE-ISO/IEC 27001:2023**. ✅🔐
+## 8️⃣ **Interrelación Ciberseguridad y Programación**
+
+### 🔒 **8.1 Autenticación y Autorización**
+AnimatiApp implementará la autenticación mediante JWT (JSON Web Tokens), fundamentada en su capacidad de gestionar sesiones de usuario de manera eficiente y segura.
+ 🌐🔒
+
+### 🗄️ **8.2 Perfiles y Permisos de Usuarios**
+La aplicación asignará permisos específicos a perfiles de usuario, restringiendo operaciones críticas a usuarios autorizados mediante roles de acceso.
+🗄️🔐
+
+---
+
+## 9️⃣ **Políticas de seguridad**
+
+### 🔐 **Política de Control de Acceso**
+Se gestionara y controlara el acceso a los sistemas de recursos de AnimatiApp para usuarios autorizados. Los accesos a los sistemas de información críticos requerirán autenticación mediante métodos seguros. Se llevara a cabo una revisión periódica para validar la efectividad de las medidas.
+🛡️
+
+### 📂 **Política de Gestión de Incidentes de Seguridad**
+Se definen los procesos de identificación, respuesta y recuperación ante incidentes de seguridad. El personal debe estar capacitado para reconocer estos incidentes y se establecerá un **Equipo de Respuesta** para ser gestionados de manera rápida y eficaz. Todos los incidentes serán documentados y analizados.
+ 💾
+
+### 🔍 **Política de Gestión de Vulnerabilidades**
+Se analizaran las vulnerabilidades conocidas y potenciales que puedan afectar a la plataforma en todos sus componentes de software, infraestructura y redes. Las vulnerabilidades críticas deberán ser mitigadas o corregidas de inmediato, y se implementarán controles de seguridad adicionales según sea necesario.
+ 🔍⚠️
+
+### 🧱 **Política de Protección Contra Malware**
+Se establecerá la protección a todos los servidores, estaciones de trabajo y dispositivos móviles utilizados para acceder a los sistemas de la plataforma, contra las infecciones de malware que puedan comprometer su confidencialidad, integridad o disponibilidad de la información.
+⚔️
+
+### ✍️ **Política de Gestión de Contraseñas**
+AnimatiApp asegurara el uso de contraseñas robustas y la protección adecuada de las mismas solicitando el cambio regular, el uso de caracteres especiales y la no repetición de las anteriores por un tiempo establecido, entre otras cosas como, prohibir el uso compartido u uso indebido siendo esto una violación grave de seguridad. Además estas serán almacenadas de forma segura, utilizando técnicas de hash y cifrado. 
+📝
+
+### 💾🖥️ **Política de Backup y Recuperación de Datos**
+Garantizar la integridad y disponibilidad de los datos con copias de seguridad diarias, almacenadas en ubicaciones seguras fuera de la instalación y se reforzara con pruebas de restauraciones trimestrales y el establecimiento de planes de recuperación ante desastres.
+⚙️🔗
+
+### 🦺📢 **Política de Gestión de Riesgos**
+Se aplicara una evaluación anual de riesgos para identificar amenazas y establecer controles específicos contra ataques. El equipo de seguridad realizará auditorías periódicas para asegurar que los controles sean efectivos y se actualicen las medidas según cambien los riesgos.
+📣🔍
+
+---
+
+## 🔟 **Conclusión**
+El Sistema de Gestión de Riesgos implementado en AnimatiApp asegurará una protección robusta contra posibles ciberataques, garantizando la integridad, disponibilidad y confidencialidad de los datos de los usuarios. Además, se alineará con las normativas ISO/IEC 27001:2023 y 27002:2023, siguiendo buenas prácticas de ciberseguridad que garantizan el cumplimiento de los requerimientos del usuario y añaden medidas preventivas adicionales para proteger el entorno operativo.. ✅🔐
