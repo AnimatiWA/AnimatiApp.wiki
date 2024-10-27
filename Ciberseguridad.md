@@ -12,10 +12,13 @@
 ## 2️⃣ **Contexto de la Organización**
 
 ### 🌍 **2.1. Comprensión del contexto interno y externo**
-Es fundamental evaluar factores internos (**capacidades de desarrollo**, **recursos tecnológicos**, **objetivos comerciales**) y externos (**normativas legales**, **competidores**, **tecnologías emergentes**) que puedan afectar la seguridad de **AnimatiApp**. Esto se basa en el apartado **4.1** de la norma **ISO 27001**. 📊
+Es fundamental, evaluar factores internos (**capacidades de desarrollo**, **recursos tecnológicos**, **objetivos comerciales**) y externos (**normativas legales**, **competidores**, **tecnologías emergentes**) que puedan afectar la seguridad de la información de **AnimatiApp**. Esto se basa en el apartado **4.1** de la norma **ISO 27001**. 📊
 
 ### 👥 **2.2. Necesidades y expectativas de las partes interesadas**
-Las partes interesadas (**usuarios**, **procesadores de pago**, **desarrolladores**, **entidades regulatorias**) tienen requisitos específicos, como la **protección de datos personales** y **transacciones seguras**. Estos requisitos deben integrarse dentro del **sistema de gestión de seguridad de la información** de AnimatiApp. 💼
+Las partes interesadas (**usuarios**, **procesadores de pago**, **desarrolladores**, **entidades regulatorias**) tienen requisitos específicos, como la **protección de datos personales** y **transacciones seguras**. Estos requisitos deben integrarse dentro del **sistema de gestión de seguridad de la información** de AnimatiApp. 💼 
+
+### 🔑 **2.3. Alcance del sistema de gestión de la seguridad de la información**
+En línea con el apartado 4.3, todas las áreas que involucren el tratamiento de datos sensibles serán revisadas por el sistema de gestión de la **seguridad de la información** de AnimatiApp. 🔐
 
 ---
 
@@ -62,10 +65,13 @@ Se crearán procedimientos claros para la **comunicación interna** y **externa*
 
 ---
 
-## 7️⃣ **Medidas sobre la prevención de amenazas**
+## 7️⃣ **Interrelación Ciberseguridad y Proyecto**
 
-### 🔑 **7.1. Autenticación y Autorización**
-Se utilizará **JWT (JSON Web Token)** para la autenticación de usuarios, garantizando la **verificación segura** de las solicitudes entre el cliente y el servidor. Además, se implementará **Autenticación Multifactor (MFA)** para mayor seguridad. 🔐
+### 🔑 **7.1. Requerimientos de Usuario**
+* Autenticación Segura
+* Protección de Transacciones
+* Privacidad de Datos 
+🔐
 
 ### 💻 **7.2. Protección contra Malware y Ransomware**
 Se validarán y sanearán todos los datos introducidos para evitar la introducción de **scripts maliciosos** y ataques como el **ransomware** o la **inyección SQL**. 🛡️
