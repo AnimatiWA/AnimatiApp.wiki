@@ -5,7 +5,9 @@
 **AnimatiApp** es una aplicación móvil para una tienda de papelería que permite a los usuarios navegar, seleccionar y comprar productos personalizados de forma sencilla y segura. A continuación, se presenta el flujo de la aplicación:
 
 ---
+# **Deploy del Back/BD de la app**
 
+[Link de invitación al proyecto en Railway](https://railway.app/invite/llElSqrPHiO)
 ---
 
 # 🎬 **Demostración en Video de como quedó la App en el Sprint 02 - Versión Final** 🎬
