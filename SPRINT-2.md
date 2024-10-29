@@ -121,6 +121,9 @@ El Sprint 2 tiene como objetivo continuar con el desarrollo de la aplicación m�
    - 📑 **Mejora en la documentación**: Se designará responsables para cada sección de la documentación, asegurando que esté completa y revisada antes del cierre del próximo sprint.
    - 📝 **Casos de prueba**: Se completará la estructura de los casos de prueba, asegurando que cubran todas las funcionalidades críticas y que se documenten de manera adecuada para el próximo sprint.
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/24e09906-d079-4b1a-b3ba-579c377de243" width="500"/>
+</div>
 
 
 ## 📌 **Notas y Documentación Adicional**
