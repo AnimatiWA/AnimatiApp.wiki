@@ -97,8 +97,29 @@ El Sprint 2 tiene como objetivo continuar con el desarrollo de la aplicación m�
   
 ---
 
-  
+## 2. **Retrospectiva del Sprint 2**
+- **Fecha:** 24/10/2024 
+- ✅ **Lo que se hizo bien**:
+   - 📝 **Desarrollo del CRUD**: Se completaron las funcionalidades clave del CRUD para la interacción con la base de datos, permitiendo la gestión eficiente de los datos.
+   - 🧪 **Pruebas funcionales iniciales**: Se realizaron pruebas iniciales exitosas, confirmando el funcionamiento correcto de varias funcionalidades de la aplicación.
+   - 💬 **Comunicación efectiva**: La comunicación entre los miembros del equipo mejoró, lo que permitió una mayor coordinación y la gestión eficaz de las tareas a través del tablero de GitHub.
 
+
+- 🛠️ **Lo que debemos mejorar**:
+   - 🔧 **Problemas técnicos con la API**: Se encontraron dificultades en la integración de la API, lo que retrasó el avance del desarrollo.
+   - 🐞 **Gestión de bugs**: La clasificación de los bugs por severidad no fue eficiente, y algunos de alta prioridad no se resolvieron a tiempo.
+   - 🙅 **Participación limitada**: Un miembro del equipo no participó activamente, lo que afectó el ritmo del trabajo.
+   - 📤 **Exportación del APK**: Hubo dificultades en la exportación del APK/ZIP y en su subida al repositorio de GitHub, lo que provocó retrasos.
+   - 📝 **Documentación incompleta**: Algunas secciones de la documentación no se completaron a tiempo, lo que complicó la revisión final del sprint.
+   - 📑 **Casos de prueba**: Se intento completar la estructura de los casos de prueba, asegurando un buen desarrollo en las pruebas planificadas.
+
+- 🔄 **Plan de acción para la mejora continua**:
+   - 🧑‍💻 **Solución de problemas en la API**: Se priorizará la solución de los problemas técnicos en la API en el próximo sprint, asignando un equipo dedicado a su revisión y corrección.
+   - 🐞 **Mejora en la gestión de bugs**: Se implementará una clasificación más rigurosa por severidad y prioridad, estableciendo responsables y plazos claros para la resolución de cada bug.
+   - 👥 **Participación del equipo**: Se realizará una reunión para revisar la participación del equipo y reorganizar las tareas según la disponibilidad de cada miembro.
+   - 📤 **Proceso de exportación de APK**: Se creará un protocolo detallado para la exportación y revisión del APK, con responsables asignados para evitar futuros problemas.
+   - 📑 **Mejora en la documentación**: Se designará responsables para cada sección de la documentación, asegurando que esté completa y revisada antes del cierre del próximo sprint.
+   - 📝 **Casos de prueba**: Se completará la estructura de los casos de prueba, asegurando que cubran todas las funcionalidades críticas y que se documenten de manera adecuada para el próximo sprint.
 
 
 
