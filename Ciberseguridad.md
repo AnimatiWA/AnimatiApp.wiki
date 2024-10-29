@@ -1,6 +1,13 @@
 # 🎯 **Plan de Seguridad para AnimatiApp** 🚀
 
+
 [📄 **Ver el documento completo del Plan de Seguridad de AnimatiApp**](https://docs.google.com/document/d/12r5nJp0mHDVgwnsCwo1Z-lFHlZEDWAMXU_Nf1bdxdVM/edit) 🔗
+
+---
+
+## 🧪 **Test case** ✔️
+
+[📄 **Ver el documento completo del Plan de Seguridad de AnimatiApp**](https://docs.google.com/spreadsheets/d/1GuuROTQi8RcppfrOpg6ugvG-3gWvjAvD/edit?gid=538214942#gid=538214942t) 🔗
 
 ---
 
