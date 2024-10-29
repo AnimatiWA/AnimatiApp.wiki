@@ -19,7 +19,7 @@
 
 # 🎬 **Demostración en Video de como quedó la App en el Sprint 02 - Versión Final** 🎬
 
-<a href="https://youtu.be/ZU7CNVrTC6E">
+<a href="https://youtu.be/bMtNO5UbzuM">
   <img src="https://github.com/user-attachments/assets/e5beb32c-08d7-4b63-819c-84c71ae805cd" alt="Video de Demostración" width="200"/>
 </a>
 
