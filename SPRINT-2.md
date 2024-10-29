@@ -97,7 +97,7 @@ El Sprint 2 tiene como objetivo continuar con el desarrollo de la aplicación m�
   
 ---
 
-## 2. **Retrospectiva del Sprint 2**
+## **Retrospectiva del Sprint 2**
 - **Fecha:** 24/10/2024 
 - ✅ **Lo que se hizo bien**:
    - 📝 **Desarrollo del CRUD**: Se completaron las funcionalidades clave del CRUD para la interacción con la base de datos, permitiendo la gestión eficiente de los datos.
