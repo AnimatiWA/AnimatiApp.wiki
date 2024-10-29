@@ -9,6 +9,39 @@
 
 [📄 **Ver el documento Test Case**](https://docs.google.com/spreadsheets/d/1GuuROTQi8RcppfrOpg6ugvG-3gWvjAvD/edit?gid=538214942#gid=538214942t) 🔗
 
+# 📊 **Resumen de Test Cases**
+
+Este es el resumen detallado de los casos de prueba realizados por el equipo de testers, incluyendo el estado general de las pruebas.
+
+---
+
+## 📈 **Estado General de los Test Cases**
+
+- **Total de Test Cases**: 🟦 **23**
+- **Pass**: 🟩 **18**
+- **Blocked**: 🟨 **3**
+- **Fail**: 🟥 **2**
+---
+
+## 👥 **Testers Asignados**
+
+El equipo de testers que participó en la ejecución de los casos de prueba es el siguiente:
+
+| **#** | **Tester**                | **Participación** |
+|-------|---------------------------|-------------------|
+| 1     | **Luciana Ferace**         |  ✔️ Participó     |
+| 2     | **Lautaro Palacio**        |  ✔️ Participó     |
+| 3     | **Yasmin Lara Burrut**     |  ✔️ Participó     |
+| 4     | **Dalila Palomenque**      |  ✔️ Participó     |
+| 5     | **Gabriel De Nieto**       |  ✔️ Participó     |
+| 6     | **Emir Sam Sam**           |  ✔️ Participó     |
+| 7     | **Malvina Christiansen**   |  ✔️ Participó     |
+| 8     | **Uriel Rochetti**         |  ✔️ Participó     |
+
+---
+
+
+
 ---
 
 ## 1️⃣ **Objetivo**
