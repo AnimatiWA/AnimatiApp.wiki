@@ -24,6 +24,9 @@
 </a>
 
 ---
+# 🎬 **Recorrido de la aplicación - Formato video** 🎬
+
+[Link del video](https://youtu.be/bMtNO5UbzuM)
 
 ## 1️⃣ **Pantalla de Login**
 
