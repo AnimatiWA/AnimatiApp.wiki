@@ -7,7 +7,7 @@
 
 ## 🧪 **Test case** ✔️
 
-[📄 **Ver el documento completo del Plan de Seguridad de AnimatiApp**](https://docs.google.com/spreadsheets/d/1GuuROTQi8RcppfrOpg6ugvG-3gWvjAvD/edit?gid=538214942#gid=538214942t) 🔗
+[📄 **Ver el documento Test Case**](https://docs.google.com/spreadsheets/d/1GuuROTQi8RcppfrOpg6ugvG-3gWvjAvD/edit?gid=538214942#gid=538214942t) 🔗
 
 ---
 
