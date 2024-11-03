@@ -11,8 +11,8 @@ Este es el resumen detallado de los casos de prueba realizados por el equipo de 
 
 ## 📈 **Estado General de los Test Cases**
 
-- **Total de Test Cases**: 🟦 **18**
-- **Pass**: 🟩 **17**
+- **Total de Test Cases**: 🟦 **19**
+- **Pass**: 🟩 **18**
 - **Blocked**: 🟨 **1**
 
 ---
@@ -75,6 +75,35 @@ Este bug afecta la **seguridad** y la **usabilidad** del proceso de registro, ya
 **🔥 Prioridad**: Alta  
 
 ---
+
+### 🔧 #Bug03 Encontrado: Prevención de Fuerza Bruta en Intentos de Login
+
+**🗓️ Fecha de Detección**: 31/10/2024  
+**📢 Reportado por**: Profesores  
+
+### 📝 Descripción
+Se ha identificado un problema de seguridad en el sistema de login. Actualmente, no hay mecanismos para prevenir ataques de **fuerza bruta**, permitiendo múltiples intentos de inicio de sesión con credenciales incorrectas sin restricciones. Esto podría comprometer la seguridad de las cuentas de los usuarios. 🚨
+
+### 🕵️‍♂️ Pasos para Reproducir
+1. Navegar a la página de login.
+2. Intentar iniciar sesión con credenciales incorrectas repetidamente.
+3. Observar que el sistema permite intentos ilimitados sin ninguna restricción o advertencia.
+
+### ✨ Comportamiento Esperado
+- Después de 5 intentos fallidos, el sistema debería bloquear temporalmente la cuenta.
+- Debería mostrarse un mensaje de advertencia tras varios intentos fallidos.
+
+### 😬 Comportamiento Actual
+- No hay límite en la cantidad de intentos de login fallidos.
+- Los atacantes pueden intentar múltiples combinaciones de contraseñas sin ninguna penalización.
+
+### 🌟 Impacto
+Este bug representa una **vulnerabilidad crítica** que podría permitir a un atacante comprometer cuentas de usuarios mediante ataques de fuerza bruta. 🛡️
+
+**🔥 Prioridad**: Crítica  
+
+---
+
 # 🛠️ Bugs Resueltos
 
 ## ✅ Bug Resuelto: #BUG02 - Confirmación de Password en Registro
@@ -88,6 +117,20 @@ Se resolvió el bug añadiendo un campo de **confirmación de password** y valid
 Mejora en la **seguridad** y **usabilidad** del proceso de registro. 🚀
 
 ---
+
+## ✅ Bug Resuelto: #Bug03 - Prevención de Fuerza Bruta en Intentos de Login
+
+**🗓️ Fecha de Resolución**: 03/11/2024  
+**👨‍💻 Responsable**: [Gabriel De Nieto](https://github.com/GabrielNDJ)   
+
+### 📝 Descripción
+Se implementó un mecanismo para prevenir ataques de **fuerza bruta** en el sistema de login. Ahora, después de un número definido de intentos fallidos, la cuenta del usuario se bloquea temporalmente. Además, se muestra un mensaje de advertencia para informar al usuario sobre el bloqueo temporal.
+
+### 🌟 Impacto
+Esta solución refuerza la **seguridad** del sistema, evitando que atacantes puedan intentar múltiples combinaciones de contraseñas sin restricciones. Con esta mejora, protegemos las cuentas de los usuarios de accesos no autorizados. 🛡️
+
+---
+
 
 ### ⏰ **Estado**: Pendiente de resolución
 
