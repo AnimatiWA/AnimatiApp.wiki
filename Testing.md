@@ -76,7 +76,7 @@ Este bug afecta la **seguridad** y la **usabilidad** del proceso de registro, ya
 
 ---
 
-#### 🔧 #Bug03 Encontrado: Prevención de Fuerza Bruta en Intentos de Login
+### 🔧 #Bug03 Encontrado: Prevención de Fuerza Bruta en Intentos de Login
 
 **🗓️ Fecha de Detección**: 31/10/2024  
 **📢 Reportado por**: Profesores  
