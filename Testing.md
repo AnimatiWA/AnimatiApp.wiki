@@ -52,7 +52,7 @@ El equipo de testers que participó en la ejecución de los casos de prueba es e
 **🗓️ Fecha de Detección**: 31/10/2024  
 **📢 Reportado por**: Profesores  
 
-### 📝 Descripción
+#### 📝 Descripción
 Se ha detectado un bug en la vista de Registro, donde no se incluye un campo para la **confirmación de password**. Este problema podría permitir que los usuarios ingresen contraseñas incorrectas sin darse cuenta, lo que podría causar problemas de acceso y frustración. 😟
 
 ### 🕵️‍♂️ Pasos para Reproducir
