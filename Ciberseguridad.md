@@ -18,9 +18,9 @@ Este es el resumen detallado de los casos de prueba realizados por el equipo de 
 ## 📈 **Estado General de los Test Cases**
 
 - **Total de Test Cases**: 🟦 **23**
-- **Pass**: 🟩 **18**
+- **Pass**: 🟩 **20**
 - **Blocked**: 🟨 **3**
-- **Fail**: 🟥 **2**
+
 ---
 
 ## 👥 **Testers Asignados**
