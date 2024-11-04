@@ -28,8 +28,7 @@ El equipo de testers que participó en la ejecución de los casos de prueba es e
 | 4     | **Dalila Palomenque**      |  ✔️ Participó     |
 | 5     | **Gabriel De Nieto**       |  ✔️ Participó     |
 | 6     | **Emir Sam Sam**           |  ✔️ Participó     |
-| 7     | **Malvina Christiansen**   |  ✔️ Participó     |
-| 8     | **Uriel Rochetti**         |  ✔️ Participó     |
+| 7     | **Uriel Rochetti**         |  ✔️ Participó     |
 
 ---
 
