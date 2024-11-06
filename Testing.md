@@ -11,10 +11,15 @@ Este es el resumen detallado de los casos de prueba realizados por el equipo de 
 
 ## 📈 **Estado General de los Test Cases**
 
-- **Total de Test Cases**: 🟦 **39**
-- **Pass**: 🟩 **39**
-- **Test Case**: 🟧 **19**
-- **Test Accesibilidad**: 🟪 **20**
+## 🚥 **Total de Test Cases**: 🟦 **39**   
+- **Test Case**: 🟧 **19**          
+- **Test Accesibilidad**: 🟪 **20**  
+- ### **Pass**: 🟩 **39**                 
+
+## 👾 **Bugs**:
+- **Total:** 🔴 **04** 
+- **Resueltos:** 🟢 **03** 
+
 ---
 
 ## 👥 **Testers Asignados**
@@ -38,11 +43,33 @@ El equipo de testers que participó en la ejecución de los casos de prueba es e
 
 ---
 
-### 🔧 **TC011 - Problema con la recepción de emails**
+### 🔧 #Bug01 Encontrado: Accesibilidad - Diferenciar color del título y texto de la vista de contacto.
 
-**Descripción**: Actualmente, al ejecutar el test case **TC011**, los emails no se están recibiendo correctamente. Este problema impide la validación del flujo de pruebas que requiere confirmación por correo electrónico.
+**🗓️ Fecha de Detección**: 31/10/2024  
+**📢 Reportado por**: Profesores  
 
-**Posible Solución**: Revisar la configuración del servidor de correo o los servicios de notificación. Verificar si los mensajes están siendo bloqueados o si hay algún retraso en la entrega.
+#### 📝 Descripción
+Se ha detectado un bug en la vista de Contacto. Al acceder a la vista el titulo posee los mismos colores y formato que los botones inferiores, que tienen acceso a las diferentes vías de comunicación y redes sociales. Este problema podría generar confusión en los usuarios tomando el titulo como un posible acceso a otro lado. 😟
+
+#### 🕵️‍♂️ Pasos para Reproducir
+1.La aplicación está instalada y abierta.
+2.El usuario tiene que tener una cuenta registrada previamente.
+3.El sistema de backend de registro está operativo
+4.Iniciar sesión con éxito y dirigirnos a la vista de Contacto
+5.Tener descargada la aplicación de prueba de accesibilidad  para realizar análisis
+
+#### ✨ Comportamiento Esperado
+- El titulo debe tener un color distinto para resaltar como un título.
+- Los elementos deben ser visibles, con los colores y contraste adecuado. No generar confusión de cual es su propósito.
+
+#### 😬 Comportamiento Actual
+- La información de la pagina, especialmente el titulo, se presta a confusión considerándose este como un titulo. 
+
+#### 🌟 Impacto
+Este bug afecta la **visibilidad** y la **usabilidad** del la pagina de contacto, ya que los usuarios podrían considerar que los botones de la pagina no funcionan o sentirse desorientados respecto de la idea principal. 🛡️
+
+**🔥 Prioridad**: Media
+
 
 --- 
 
@@ -104,6 +131,18 @@ Este bug representa una **vulnerabilidad crítica** que podría permitir a un at
 ---
 
 ## 🛠️ Bugs Resueltos
+
+### ✅ Bug Resuelto: #BUG01 - Accesibilidad - Diferenciar color del título y texto de la vista de contacto.
+**🗓 Fecha de Resolución**: 05/11/2024  
+**👨‍💻 Responsable**: Lautaro Palacio [Pala797](https://github.com/Pala797)
+
+#### 📝 Descripción
+Se modificaron los colores y diseños para que la pagina sea confortable a al vista del usuario.
+
+#### 🌟 Impacto
+Mejora en la **visibilidad** y **usabilidad** del uso de la pagina de contacto. 🚀
+
+---
 
 ### ✅ Bug Resuelto: #BUG02 - Confirmación de Password en Registro
 **🗓 Fecha de Resolución**: 03/11/2024  
