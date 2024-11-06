@@ -12,12 +12,12 @@ Este es el resumen detallado de los casos de prueba realizados por el equipo de 
 ## 📈 **Estado General de los Test Cases**
 
 ## 🚥 **Total de Test Cases**: 🟦 **39**   
-- **Test Case**: 🟧 **19**          
+- **Test Case**: ⬜ **19**          
 - **Test Accesibilidad**: 🟪 **20**  
 - ### **Pass**: 🟩 **39**                 
 
 ## 👾 **Bugs**:
-- **Total:** 🔴 **04** 
+- **Total:** 🟡 **04** 
 - **Resueltos:** 🟢 **03** 
 
 ---
@@ -52,11 +52,11 @@ El equipo de testers que participó en la ejecución de los casos de prueba es e
 Se ha detectado un bug en la vista de Contacto. Al acceder a la vista el titulo posee los mismos colores y formato que los botones inferiores, que tienen acceso a las diferentes vías de comunicación y redes sociales. Este problema podría generar confusión en los usuarios tomando el titulo como un posible acceso a otro lado. 😟
 
 #### 🕵️‍♂️ Pasos para Reproducir
-1.La aplicación está instalada y abierta.
-2.El usuario tiene que tener una cuenta registrada previamente.
-3.El sistema de backend de registro está operativo
-4.Iniciar sesión con éxito y dirigirnos a la vista de Contacto
-5.Tener descargada la aplicación de prueba de accesibilidad  para realizar análisis
+1. La aplicación está instalada y abierta.
+2. El usuario tiene que tener una cuenta registrada previamente.
+3. El sistema de backend de registro está operativo
+4. Iniciar sesión con éxito y dirigirnos a la vista de Contacto
+5. Tener descargada la aplicación de prueba de accesibilidad  para realizar análisis
 
 #### ✨ Comportamiento Esperado
 - El titulo debe tener un color distinto para resaltar como un título.
@@ -130,6 +130,39 @@ Este bug representa una **vulnerabilidad crítica** que podría permitir a un at
 
 ---
 
+### 🔧 #Bug04 Encontrado: Recuperación de contraseña mediante enlace enviado por correo electrónico.
+
+**🗓️ Fecha de Detección**: 31/10/2024  
+**📢 Reportado por**: Profesores  
+
+#### 📝 Descripción
+Se ha identificado un problema de seguridad en el sistema de login. El usuario, al no poder acceder a su cuenta por inconvenientes con su contraseña, puede solicitar mediante el link "¿Olvidaste tu contraseña?" el envió de un correo electrónico. Mediante este correo le llegara un enlace para reestablecer su contraseña. Actualmente, el correo es enviado correctamente pero no contiene ningún enlace, generando un gran problema para el usuario al no poder reestablecer su contraseña. Esto podría comprometer la seguridad de las cuentas de los usuarios. 🚨
+
+#### 🕵️‍♂️ Pasos para Reproducir
+1. Navegar a la página de recuperación de contraseña.
+2. Ingresar el correo electrónico registrado.
+3. Hacer clic en "Enviar correo de recuperación".
+4. Ingresar al correo de restablecimiento
+5. Hacer clic en enlace de restablecimiento
+6. Ingresar nueva contraseña
+7. Confirmar
+
+#### ✨ Comportamiento Esperado
+- El usuario debería recibir un correo con un enlace para cambiar su contraseña.
+- El enlace debería redirigir a pantalla para ingresar nueva contraseña
+- Se debería guardar nueva contraseña
+
+#### 😬 Comportamiento Actual
+- El usuario recibe el correo para la recuperación de la contraseña a su correo de usuario registrado.
+- El correo contiene un mensaje pero no contiene el enlace para la recuperación de la contraseña.
+
+#### 🌟 Impacto
+Este bug representa una falla en la *seguridad** y la **usabilidad** del proceso de recuperación de contraseña, ya que los usuarios podrían ingresar contraseñas incorrectas y generar el bloqueo parcial de su cuenta o no poder iniciar sesión directamente. 🛡️
+
+**🔥 Prioridad**: Crítica 
+
+---
+
 ## 🛠️ Bugs Resueltos
 
 ### ✅ Bug Resuelto: #BUG01 - Accesibilidad - Diferenciar color del título y texto de la vista de contacto.
@@ -171,7 +204,7 @@ Esta solución refuerza la **seguridad** del sistema, evitando que atacantes pue
 
 
 #### ⏰ **Estado**: Pendiente de resolución
-
+### 🔧 #Bug04: Recuperación de contraseña mediante enlace enviado por correo electrónico.
 ---
 
 
