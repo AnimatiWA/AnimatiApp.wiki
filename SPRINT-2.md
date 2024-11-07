@@ -115,11 +115,17 @@ El Sprint 2 tiene como objetivo continuar con el desarrollo de la aplicación m�
 
 - 🔄 **Plan de acción para la mejora continua**:
    - 🧑‍💻 **Solución de problemas en la API**: Se priorizará la solución de los problemas técnicos en la API en el próximo sprint, asignando un equipo dedicado a su revisión y corrección.
+     - **Tiempo estimado:** 5 días (inicio inmediato del sprint).
    - 🐞 **Mejora en la gestión de bugs**: Se implementará una clasificación más rigurosa por severidad y prioridad, estableciendo responsables y plazos claros para la resolución de cada bug.
+      - **Tiempo estimado:** 2 días (diseño e implementación del sistema de clasificación).
    - 👥 **Participación del equipo**: Se realizará una reunión para revisar la participación del equipo y reorganizar las tareas según la disponibilidad de cada miembro.
+      - **Tiempo estimado:** 1 día (planificación y ejecución de la reunión).
    - 📤 **Proceso de exportación de APK**: Se creará un protocolo detallado para la exportación y revisión del APK, con responsables asignados para evitar futuros problemas.
+      - **Tiempo estimado:** 3 días (documentación y prueba del protocolo).
    - 📑 **Mejora en la documentación**: Se designará responsables para cada sección de la documentación, asegurando que esté completa y revisada antes del cierre del próximo sprint.
+      - **Tiempo estimado:** 4 días (paralelamente al desarrollo).
    - 📝 **Casos de prueba**: Se completará la estructura de los casos de prueba, asegurando que cubran todas las funcionalidades críticas y que se documenten de manera adecuada para el próximo sprint.
+      - **Tiempo estimado:** 4 días (paralelamente al desarrollo).
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/24e09906-d079-4b1a-b3ba-579c377de243" width="500"/>
