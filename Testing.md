@@ -11,10 +11,10 @@ Este es el resumen detallado de los casos de prueba realizados por el equipo de 
 
 ## 📈 **Estado General de los Test Cases**
 
-## 🚥 **Total de Test Cases**: 🟦 **39**   
-- **Test Case**: ⬜ **19**          
-- **Test Accesibilidad**: 🟪 **20**  
-- ### **Pass**: 🟩 **39**                 
+## 🚥 **Total de Test Cases**: 🟦 **42**   
+- **Test Case**: ⬜ **21**          
+- **Test Accesibilidad**: 🟪 **21**  
+- ### **Pass**: 🟩 **38**                 
 
 ## 👾 **Bugs**:
 - **Total:** 🟡 **04** 
