@@ -4,8 +4,6 @@
 
 🔧 **CRUD Completo:** Asegurar que las operaciones CRUD estén funcionando correctamente en la aplicación.
 
-🔒 **Seguridad y Validación:** Comprobar que la autenticación y autorización (Auth0/JWT) estén bien integradas y seguras.
-
 📤 **Exportar la Aplicación:** Generar el APK final para subirlo al repositorio.
 
 
