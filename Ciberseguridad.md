@@ -17,9 +17,10 @@ Este es el resumen detallado de los casos de prueba realizados por el equipo de 
 
 ## 📈 **Estado General de los Test Cases**
 
-- **Total de Test Cases**: 🟦 **23**
-- **Pass**: 🟩 **20**
-- **Blocked**: 🟨 **3**
+- **Total de Test Cases**: 🟦 **18**
+- **Pass**: 🟩 **15**
+- **Blocked**: 🟨 **2**
+- **Failed**: 🟥 **1**
 
 ---
 
@@ -35,8 +36,7 @@ El equipo de testers que participó en la ejecución de los casos de prueba es e
 | 4     | **Dalila Palomenque**      |  ✔️ Participó     |
 | 5     | **Gabriel De Nieto**       |  ✔️ Participó     |
 | 6     | **Emir Sam Sam**           |  ✔️ Participó     |
-| 7     | **Malvina Christiansen**   |  ✔️ Participó     |
-| 8     | **Uriel Rochetti**         |  ✔️ Participó     |
+| 7     | **Uriel Rochetti**         |  ✔️ Participó     |
 
 ---
 
