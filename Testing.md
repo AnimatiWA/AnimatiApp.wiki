@@ -18,7 +18,7 @@ Este es el resumen detallado de los casos de prueba realizados por el equipo de 
 
 ## 👾 **Bugs**:
 - **Total:** 🟡 **04** 
-- **Resueltos:** 🟢 **03** 
+- **Resueltos:** 🟢 **04** 
 
 ---
 
@@ -202,9 +202,22 @@ Esta solución refuerza la **seguridad** del sistema, evitando que atacantes pue
 
 ---
 
+### ✅ Bug Resuelto: #Bug04 - Enlace de Restablecimiento de Contraseña Incompleto en el Correo de Recuperación
+
+**🗓️ Fecha de Resolución**: 04/11/2024  
+**👨‍💻 Responsable**: [Emir Samsam](https://github.com/emir-argcoder)  , [Luciana Ferace](https://github.com/Looser3058) , [Uriel Rochetti](https://github.com/RochettiUriel) 
+
+#### 📝 Descripción
+Se resolvió un problema en el sistema de recuperación de contraseña en el cual el correo de restablecimiento se enviaba al usuario, pero sin un código de verificación necesario para cambiar la contraseña. Se modificó el proceso de generación del correo y el backend para incluir un **código seguro y temporal** que permite al usuario restablecer su contraseña de forma eficaz al ingresarlo en la pantalla de recuperación.
+
+#### 🌟 Impacto
+Esta solución mejora significativamente la **seguridad** y **usabilidad** del sistema de recuperación de contraseña, permitiendo a los usuarios restablecer sus contraseñas de forma segura y sin inconvenientes. Este cambio refuerza la confianza en el sistema y evita problemas de acceso para los usuarios. 🛡️
+
+---
+
 
 #### ⏰ **Estado**: Pendiente de resolución
-### 🔧 #Bug04: Recuperación de contraseña mediante enlace enviado por correo electrónico.
+
 ---
 
 
