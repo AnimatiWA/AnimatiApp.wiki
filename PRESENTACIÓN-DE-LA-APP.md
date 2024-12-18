@@ -12,6 +12,12 @@
 
 ---
 
+# **Script SQL de la BD limpia (Link al archivo en el repo)**
+
+[Script SQL](https://github.com/AnimatiWA/AnimatiApp/blob/f9c407345087782746218fcd48971a059e45ee7c/Documentacion%20de%20Base%20de%20Datos/tiendaanimati_bd.sql)
+
+---
+
 # **Archivo .zip con el proyecto mobile**
 
 [Link al archivo en Drive](https://drive.google.com/file/d/1mlq-ho6C-bOILy_g0v5d2ltGUBIAsddX/view?usp=sharing)
