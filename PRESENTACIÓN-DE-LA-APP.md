@@ -6,11 +6,18 @@
 
 ---
 
-# **APK de la aplicacion (Link al archivo en el repo)
+# **APK de la aplicacion (Link al archivo en el repo)**
 
 [APK](https://github.com/AnimatiWA/AnimatiApp/blob/main/AnimatiApp%20Android/app/release/app-release.apk)
 
 ---
+
+# **Archivo .zip con el proyecto mobile**
+
+[Link al archivo en Drive](https://drive.google.com/file/d/1mlq-ho6C-bOILy_g0v5d2ltGUBIAsddX/view?usp=sharing)
+
+---
+
 # **Deploy del Back/BD de la app**
 
 [Link de invitación al proyecto en Railway](https://railway.app/invite/llElSqrPHiO)
